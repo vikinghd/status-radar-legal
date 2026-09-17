@@ -11,3 +11,4 @@ Status monitoring app for iOS. Track outages for the services you depend on.
 
 - [Privacy Policy](/privacy)
 - [Terms of Service](/terms)
+- [Support](/support)
