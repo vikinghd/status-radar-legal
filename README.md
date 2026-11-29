@@ -49,16 +49,22 @@ Just edit `privacy.md` / `terms.md`, commit, and push to `gh-pages`. Changes go 
 
 ## Before Submitting to App Store
 
-Before submission, replace these two placeholders in both `privacy.md` and `terms.md`:
+✅ **占位符已全部替换。** 三个页面的联系邮箱统一成
+`vikinghd+status-radar@gmail.com`(privacy.md / terms.md / support.md),
+gh-pages 三个页面都已上线并验证 200 OK:
 
-- `[TODO: your-email@example.com]` → your real email address (Apple will mail-test this)
+- `https://vikinghd.github.io/status-radar-legal/privacy`
+- `https://vikinghd.github.io/status-radar-legal/terms`
+- `https://vikinghd.github.io/status-radar-legal/support`
 
-Then update `Status Radar` app's `LegalLinksStore`:
+app 里的 `LegalLinksStore` **已经把这三个 URL 作为 fallback 写死在代码里**
+(`LegalLinksStore.Canonical`),Release / TestFlight / App Store 三个环境都一样,
+reviewer 装完直接点就是真链接。UserDefaults 只是可选覆盖项:
 
 ```bash
-# Add these to UserDefaults in Xcode console / via Settings screen (when built) or via TestFlight
-defaults write -app StatusRadar legal.privacyPolicyURL "https://[YOUR-GITHUB-USERNAME].github.io/status-radar-legal/privacy"
-defaults write -app StatusRadar legal.termsOfServiceURL "https://[YOUR-GITHUB-USERNAME].github.io/status-radar-legal/terms"
+# 仅在需要临时指向别的 URL 时才需要(一般不用)
+defaults write -app StatusRadar legal.privacyPolicyURL "https://vikinghd.github.io/status-radar-legal/privacy"
+defaults write -app StatusRadar legal.termsOfServiceURL "https://vikinghd.github.io/status-radar-legal/terms"
 ```
 
 The in-app `Manage → Privacy Policy` and `Terms of Service` rows (added in v1.6.4) will then open these URLs in-app via `SFSafariViewController`.
@@ -67,6 +73,7 @@ The in-app `Manage → Privacy Policy` and `Terms of Service` rows (added in v1.
 
 In App Store Connect → App Information, paste these URLs into:
 
-- **Privacy Policy URL:** `https://[YOUR-GITHUB-USERNAME].github.io/status-radar-legal/privacy`
+- **Privacy Policy URL:** `https://vikinghd.github.io/status-radar-legal/privacy`
+- **Support URL:** `https://vikinghd.github.io/status-radar-legal/support`
 
 That's the only URL field Apple requires for the submission form. (Terms URL is included for completeness in the App and in this hosting set, but Apple doesn't ask for it in App Store Connect.)

@@ -1,12 +1,13 @@
 # Status Radar — Privacy Policy
 
-_Last updated: 2026-07-03_  
-_Effective for: Status Radar v1.6.4 and later_
+_Last updated: 2026-11-26_  
+_Effective for: Status Radar v1.6.5 and later_
 
 **Operator:** vikinghd research lab  
-**Contact:** vikinghd@gmail.com  
+**Contact:** vikinghd+status-radar@gmail.com  
 **App Name:** Status Radar  
-**App Store ID:** [TODO: fill in after first App Store release]
+**Availability:** Status Radar is available on the App Store for iPhone and iPad  
+**Bundle ID:** com.vikinghd.StatusRadar
 
 ---
 
@@ -31,7 +32,7 @@ These are **never** synced to a server operated by us. They are **not** backed u
 
 ## 3. Notification Permission
 
-We ask for notification permission **at the moment you first have a service that could alert you**, not on app launch. The prompt explains what notifications will say.
+We ask for notification permission **after you finish onboarding**, from a banner on the Dashboard — not on app launch, and not before you have told us what you want to track. The banner has two buttons, "Enable Notifications" and "Not now"; the system prompt appears only if you tap "Enable".
 
 If you decline:
 - The app still works — you open it manually to check statuses.
@@ -63,11 +64,19 @@ Status Radar is not directed at children under 13. We do not knowingly collect i
 
 ## 7. Data Retention & Deletion
 
-All data is on your device. **Deleting the app deletes all of it.**
+All data is on your device. You can erase it in two ways:
+
+1. **In the app:** `Manage` → **Clear Local Data**. This removes every monitored service,
+   your notification rules, your status history, and the Spotlight index for your services
+   from this device, immediately. It cannot be undone.
+2. **By deleting the app.** Deleting the app also deletes all of it.
 
 If you want to keep the data:
 - Don't delete the app (data stays)
 - Standard iOS automatic iCloud Backup (if enabled) covers it
+
+Your Pro subscription is **not** affected by clearing local data — it is managed by Apple and
+can be restored with the **Restore Purchases** button in the paywall.
 
 If you have feedback or a legal request, contact us at the address above. We will respond within 30 days.
 
@@ -75,6 +84,7 @@ If you have feedback or a legal request, contact us at the address above. We wil
 
 Since we have no data about you on our side, there is nothing to export, correct, or delete from our side. All your rights are exercised directly on your device:
 
+- **Clear Local Data** in `Manage` (see §7) — erases everything the app stores about your usage
 - Delete the app
 - Use iOS Settings to manage subscriptions and notifications
 
@@ -84,9 +94,9 @@ We will update this page before any change takes effect, with a new "Last update
 
 ## 10. Contact
 
-For any questions: vikinghd@gmail.com  
+For any questions: vikinghd+status-radar@gmail.com  
 We respond within 7 days.
 
 ---
 
-_Generated for Status Radar v1.6.4 on 2026-07-03. Operator: vikinghd research lab._
+_Generated for Status Radar v1.6.5 on 2026-11-26. Operator: vikinghd research lab._

@@ -1,10 +1,10 @@
 # Status Radar — Terms of Service
 
 _Last updated: 2026-07-03_  
-_Effective for: Status Radar v1.6.4 and later_
+_Effective for: Status Radar v1.6.5 and later_
 
 **Operator:** vikinghd research lab  
-**Contact:** vikinghd@gmail.com  
+**Contact:** vikinghd+status-radar@gmail.com  
 **App Name:** Status Radar
 
 ---
@@ -75,9 +75,9 @@ These Terms are governed by the laws of the jurisdiction where **vikinghd resear
 
 ## 11. Contact
 
-For any questions regarding these Terms: vikinghd@gmail.com  
+For any questions regarding these Terms: vikinghd+status-radar@gmail.com  
 We respond within 7 days.
 
 ---
 
-_Generated for Status Radar v1.6.4 on 2026-07-03. Operator: vikinghd research lab._
+_Generated for Status Radar v1.6.5 on 2026-11-26. Operator: vikinghd research lab._
